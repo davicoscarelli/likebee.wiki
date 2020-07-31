@@ -13,7 +13,7 @@ The code in the cloud is divided into two parts: API and Dashboard. The API is r
 Contents:
  * [Database](https://github.com/davicoscarelli/likebee/wiki/Cloud#database)
  * [API](https://github.com/davicoscarelli/likebee/wiki/Cloud#api)
- * Dashboard
+ * [Dashboard](https://github.com/davicoscarelli/likebee/wiki/Cloud#dashboard)
 
 ## Database
 

@@ -45,4 +45,4 @@ Moreover, LikeBee had an ongoing pilot project to be conducted with the partners
 * https://www.linkedin.com/in/davicoscarelli/[Davi Coscarelli] (Tech guy)
 * https://www.linkedin.com/in/%C3%ADcaro-bacelar-0b8530171/[Ícaro Bacelar] (Business man)
 
-image::https://user-images.githubusercontent.com/48040161/89066719-4f4e7480-d344-11ea-9a90-5bd069a9cbf1.jpg[Team]
+![](https://user-images.githubusercontent.com/48040161/89066719-4f4e7480-d344-11ea-9a90-5bd069a9cbf1.jpg)

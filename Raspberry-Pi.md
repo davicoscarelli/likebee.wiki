@@ -7,7 +7,7 @@ HiveBin's internal system revolves around an artificial intelligence algorithm r
 The user starts the process by clicking on the "START" button on the device interface. Then, the code performs a routine to open the compartment where the user will insert the garbage. After detecting the insertion of a material, the device automatically closes the compartment to process the object. First, it uses image processing to identify whether an object exists or not. If the image processing detects an object, a frame is collected and fed into a TensorFlow model, which runs a Convolutional Neural Network to recognize the object and define the score to be given to the user. As soon as the model identifies the type of material, it returns the value which is assigned to a QRCode and displayed to the user.
 
 
-## Setting up Tensorflow and OpenCV (Tudorial by [EdjeElectronics](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi))
+## Setting up Tensorflow and OpenCV (Tutorial written by [EdjeElectronics](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi))
 ### 1. Update the Raspberry Pi
 First, the Raspberry Pi needs to be fully updated. Open a terminal and issue:
 ```
@@ -109,9 +109,10 @@ Now the model is in the object_detection directory and ready to be used.
 
 ## Installing and Running the device's code 
 
-First, you need to install the dependency responsible for generating the QR Code (The last dependency needed). To do so, just run the code:
+First, you need to install the dependencies responsible for generating the QR Code and drawing the Interface. To do so, just run the following commands:
 ```
 npm install qrcode
+npm install pygame
 ```
 
 Ok, now you have all dependencies needed. Let's download the code responsible for detecting the right type of garbage (in the case of this demonstration, it detects water bottles). Run the next code inside the folder `/home/pi/tensorflow1/models/research/object_detection`:
@@ -127,3 +128,4 @@ The last configuration you need to do is enable the camera if you are using a ca
 <p align="center">
   <img src="https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi/raw/master/doc/camera_enabled.png">
 </p>
+

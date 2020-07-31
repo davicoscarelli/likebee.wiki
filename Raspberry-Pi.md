@@ -1,4 +1,12 @@
-## Steps (Tudorial by [EdjeElectronics](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi))
+## Introduction
+
+HiveBin's internal system revolves around an artificial intelligence algorithm running on a Raspberry Pi.
+
+###The code works as follows:
+The user starts the process by clicking on the "START" button on the device interface. Then, the code performs a routine to open the compartment where the user will insert the garbage. After detecting the insertion of a material, the device automatically closes the compartment to process the object. First, it uses image processing to identify whether an object exists or not. If the image processing detects an object, a frame is collected and fed into a TensorFlow model, which runs a Convolutional Neural Network to recognize the object and define the score to be given to the user. As soon as the model identifies the type of material, it returns the value which is assigned to a QRCode and displayed to the user.
+
+
+## Setting up Tensorflow and OpenCV (Tudorial by [EdjeElectronics](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi))
 ### 1. Update the Raspberry Pi
 First, the Raspberry Pi needs to be fully updated. Open a terminal and issue:
 ```
@@ -8,7 +16,7 @@ sudo apt-get dist-upgrade
 Depending on how long it’s been since you’ve updated your Pi, the upgrade could take anywhere between a minute and an hour.
 
 <p align="center">
-  <img src="doc/update.png">
+  <img src="https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi/raw/master/doc/update.png">
 </p>
 
 ### 2. Install TensorFlow
@@ -73,7 +81,7 @@ export PYTHONPATH=$PYTHONPATH:/home/pi/tensorflow1/models/research:/home/pi/tens
 ```
 
 <p align="center">
-  <img src="doc/bashrc.png">
+  <img src="https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi/raw/master/doc/bashrc.png">
 </p>
 
 Then, save and exit the file. This makes it so the “export PYTHONPATH” command is called every time you open a new terminal, so the PYTHONPATH variable will always be set appropriately. Close and then re-open the terminal.
@@ -97,3 +105,24 @@ wget http://download.tensorflow.org/models/object_detection/ssdlite_mobilenet_v2
 tar -xzvf ssdlite_mobilenet_v2_coco_2018_05_09.tar.gz
 ```
 Now the model is in the object_detection directory and ready to be used.
+
+## Installing and Running the device's code 
+
+First, you need to install the dependency responsible for generating the QR Code (The last dependency needed). To do so, just run the code:
+```
+npm install qrcode
+```
+
+Ok, now you have all dependencies needed. Let's download the code responsible for detecting the right type of garbage (in the case of this demonstration, it detects water bottles). Run the next code inside the folder `/home/pi/tensorflow1/models/research/object_detection`:
+```
+wget https://raw.githubusercontent.com/davicoscarelli/likebee/master/Device/likebee.py
+```
+You need to download the interface images. Just download all the content of the folder below and place it in the same path of the HiveBin Code.
+
+https://github.com/davicoscarelli/likebee/tree/master/Device/likebee
+
+The last configuration you need to do is enable the camera if you are using a camera module (what we are using) instead of a USB camera. Just enable it on the Raspberry Pi configuration menu
+
+<p align="center">
+  <img src="https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi/raw/master/doc/camera_enabled.png">
+</p>

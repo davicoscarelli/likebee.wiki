@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48040161/89069876-642e0680-d34a-11ea-9528-1d3182e29c2f.png">
+</p>
+
 ## Introduction
 
-HiveBin's internal system revolves around an artificial intelligence algorithm running on a Raspberry Pi.
+HiveBin's internal system revolves around an artificial intelligence algorithm running on a Raspberry Pi. 
 
 **The code works as follows:**
 

@@ -129,3 +129,15 @@ The last configuration you need to do is enable the camera if you are using a ca
   <img src="https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi/raw/master/doc/camera_enabled.png">
 </p>
 
+Now you just need to run the code! Remember that some functionalities need the structure of the device, as well as its components. But you might at least have the setup detecting a water bottle and generating a qrcode. To test it, just issue:
+
+```
+python3 likebee.py
+```
+It'll firstly initialize the TensorFlow and if everything is set up correctly you should see this:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48040161/89078212-4f596f00-d35a-11ea-84a4-63e8cca8b4aa.png">
+</p>
+
+To stop the code, just click on the `Esc` key.

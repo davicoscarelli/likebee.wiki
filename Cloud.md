@@ -379,4 +379,42 @@ echo '</markers>';
 
 ?>
 ```
+Since now we have all the back-end set, we can interact with the user with the login page and the profile page, built with PHP and HTML.
+
+The Login Page shows the fields for the user and call the controller Login.
+```
+
+<?php
+include('login.php'); 
+if(isset($_SESSION['login_user'])){
+header("location: profile.php"); 
+}
+?> 
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LikeBee - Login</title>
+  <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+ <div id="login">
+  <h2>LikeBee - Dashboard</h2>
+  <form action="" method="post">
+   <label>username :</label>
+   <input id="name" name="username" placeholder="username" type="text">
+   <label>password :</label>
+   <input id="password" name="password" placeholder="**********" type="password"><br><br>
+   <input name="submit" type="submit" value=" Login ">
+   <span><?php echo $error; ?></span>
+  </form>
+ </div>
+</body>
+</html>
+```
+How it looks:
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48040161/89088359-2f33ab00-d36e-11ea-8c70-1694cb480514.png">
+</p>
+
+
 

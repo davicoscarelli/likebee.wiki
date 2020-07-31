@@ -10,8 +10,8 @@ image::https://user-images.githubusercontent.com/48040161/89064963-49a35f80-d341
 
 ### Core Technologies:
 
-----
-IBM Cloud Services
-----
+* IBM Cloud Services
+
+
 
 

@@ -8,7 +8,7 @@ In the end of each day all HiveBins around a city send statics regarding what wa
 
 image::https://user-images.githubusercontent.com/48040161/89064963-49a35f80-d341-11ea-8cc7-09bd585444d2.png[Logo]
 
-
+### Core Technologies:
 
 
 

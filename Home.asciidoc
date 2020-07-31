@@ -20,13 +20,13 @@ image::https://user-images.githubusercontent.com/48040161/89064963-49a35f80-d341
 
 #### HiveBin's Hardware:
 
-* One servo motor;
-* One simple webcam (using Multilaser Nightvision WC045);
-* One solenoid lock;
+* Servo motors;
+* Camera module (using Multilaser Nightvision WC045);
+* Solenoid lock;
 * Raspberry Pi 3;
+* 7" touch display (10cm x 10 cm);
 * Sim chip or LoRaWan System;
-* Small led display (10cm x 10 cm);
-* Solar system.
+
 
 ***
 

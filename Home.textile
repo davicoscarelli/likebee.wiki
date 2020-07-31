@@ -1,5 +1,5 @@
-## Like Bee
-##Caring Together, Because Everyone Counts – Using AL and IoT to increase recycling rates and unite people upon this cause.
+##Like Bee
+Caring Together, Because Everyone Counts – Using AL and IoT to increase recycling rates and unite people upon this cause.
 
 ***
 ### How it works:
@@ -9,22 +9,6 @@ In the end of each day all HiveBins around a city send statics regarding what wa
 image::https://user-images.githubusercontent.com/48040161/89064963-49a35f80-d341-11ea-8cc7-09bd585444d2.png[Logo]
 
 
-
-
-General System:
-•	Azure App Services;
-•	IBM Cloud Services;
-•	Convolutional Neural Network;
-•	Mobile App.
-HiveBin’s Hardware:
-•	One servo motor;
-•	One simple webcam (using Multilaser Nightvision WC045);
-•	One solenoid lock;
-•	Raspberry Pi 3;
-•	Sim chip or LoRaWan System;
-•	Small led display (10cm x 10 cm);
-•	Solar system.
-.
 
 
 

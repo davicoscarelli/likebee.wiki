@@ -1,4 +1,6 @@
-![](https://user-images.githubusercontent.com/48040161/89069876-642e0680-d34a-11ea-9528-1d3182e29c2f.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48040161/89069876-642e0680-d34a-11ea-9528-1d3182e29c2f.png">
+</p>
 
 # Like Bee
 
@@ -44,7 +46,7 @@ Moreover, LikeBee had an ongoing pilot project to be conducted with the partners
 ***
 
 ## Our Team:
-* [Davi Coscarelli](https://www.linkedin.com/in/davicoscarelli/) (Tech guy)
+* [Davi Coscarelli](https://www.linkedin.com/in/davicoscarelli/) (Tech guru)
 * [Ícaro Bacelar](https://www.linkedin.com/in/%C3%ADcaro-bacelar-0b8530171/) (Business man)
 
 <p align="center">

@@ -1,5 +1,5 @@
-### Introduction
+## Introduction
 * [Home](https://github.com/davicoscarelli/likebee/wiki/)
 
-### Setup
+## Setup
 * [Raspberry Pi](https://github.com/davicoscarelli/likebee/wiki/)

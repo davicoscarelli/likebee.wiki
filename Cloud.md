@@ -6,7 +6,7 @@
 
 This part is responsible for organizing all the data provided by the HiveBins, which shows the locations that need more attention and awareness campaigns.
 
-### Introduction
+## Introduction
 
 The code in the cloud is divided into two parts: API and Dashboard. The API is responsible for receiving all the data provided by the device and registering on our IBM Database. The Dashboard is an online platform where institutions and the government can see this data in real-time, helping the creation of better campaigns and public policies. The Dashboard can also be used by our crew, to monitor the condition of each HiveBin, making maintenance easier.
 
@@ -256,3 +256,127 @@ else{
     }
 ?>
 ```
+
+## Dashboard
+This is our dashboard system using PHP, MySql, Session, HTML, and CSS on which users can log in to the main page, where all HiveBins data is shown on a map. Institutions can monitor the amount of garbage globally and in each region with this nice and clean interface.
+
+First, we have the Session, a PHP code that connects with the database. It is located at `Dashboard/session.php`
+```
+<?php
+$conn = mysqli_connect("localhost", "likebee", "", "likebee");
+session_start();  
+$user_check = $_SESSION['login_user']; 
+$query_login = "SELECT username from login where username = '$user_check'"; 
+$sql_login = mysqli_query($conn, $query_login); 
+$login_row = mysqli_fetch_assoc($sql_login); 
+$login_session = $login_row['username'];
+
+$nothing = False;
+$query_markers = "SELECT * from markers";
+$sql_markers = mysqli_query($conn, $query_markers);
+$name = array();
+$m=0;
+while ($markers_rows = mysqli_fetch_assoc($sql_markers)){
+  if ($markers_rows['username'] == $login_session){
+	$name[$m] = $markers_rows['name'];
+	$Id_marker[$m] = $markers_rows['id'];
+	$m=$m+1;
+	}
+  else{
+  	$nothing = True;
+  }
+
+}
+
+?>
+```
+Then we have 3 controllers. Login, Logout, and Markers, located at `login.php`, `logout.php`, and `markers.php` respectively. They are responsible for making the CRUD of the data, as well as validate the user credentials.
+
+The Login Controller:
+```
+<?php
+include('session.php'); 
+session_start();  
+$error = '';  
+if (isset($_POST['submit'])) { 
+if (empty($_POST['username']) || empty($_POST['password'])) { 
+$error = "Username or Password is invalid"; 
+} 
+else{ 
+
+$username = $_POST['username']; 
+$password = $_POST['password']; 
+ 
+$query = "SELECT username, password from login where username=? AND password=? LIMIT 1"; 
+
+$stmt = $conn->prepare($query); 
+$stmt->bind_param("ss", $username, $password); 
+$stmt->execute(); 
+$stmt->bind_result($username, $password); 
+$stmt->store_result(); 
+if($stmt->fetch()) {
+$_SESSION['login_user'] = $username; 
+header("location: profile.php");  
+} 
+else { 
+$error = "Username or Password is invalid"; 
+} 
+mysqli_close($conn); 
+} 
+}
+?>
+```
+
+The Logout Controller:
+```
+<?php
+session_start(); 
+if(session_destroy()){
+header("Location: index.php"); 
+}
+?>
+```
+
+The Marker Controller:
+```
+<?php
+require("session.php");
+
+function parseToXML($htmlStr)
+{
+    $xmlStr=str_replace('<','&lt;',$htmlStr);
+    $xmlStr=str_replace('>','&gt;',$xmlStr);
+    $xmlStr=str_replace('"','&quot;',$xmlStr);
+    $xmlStr=str_replace("'",'&#39;',$xmlStr);
+    $xmlStr=str_replace("&",'&amp;',$xmlStr);
+    return $xmlStr;
+}
+
+$query = "SELECT * FROM markers";
+$result = mysqli_query($conn, $query);
+
+header("Content-type: text/xml");
+
+
+echo '<markers>';
+
+while ($row = mysqli_fetch_assoc($result)){
+      
+  if ($row['username'] == $login_session){
+    echo '<marker ';
+    echo 'id="' . $row['id'] . '" ';
+    echo 'name="' . parseToXML($row['name']) . '" ';
+    echo 'address="' . parseToXML($row['address']) . '" ';
+    echo 'lat="' . $row['lat'] . '" ';
+    echo 'lng="' . $row['lng'] . '" ';
+    echo 'type="' . $row['type'] . '" ';
+    echo '/>';
+  }
+  
+}
+
+echo '</markers>';
+
+?>
+```
+

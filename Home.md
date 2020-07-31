@@ -15,7 +15,7 @@ In the end of each day all HiveBins around a city send statics regarding what wa
 ## Core Technologies:
 #### General System:
 
-* IBM Cloud Services
+* IBM Cloud Services (Database + Server)
 * Convolutional Neural Network (Tensorflow)
 * Mobile Application (React Native)
 

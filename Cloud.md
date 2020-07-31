@@ -60,7 +60,7 @@ Now you should be ready to install the API and Dashboard.
 
 We created a Rest API to communicate with our database and insert all the data provided by the HiveBins. This is a PHP REST API the lightest way we found to create, read, update, or delete information on the database using the HTTP protocol.
 
-The code below shows the database credentials and a method to get a database connection using PDO. It is located on the file `/config/database.php`:
+The code below shows the database credentials and a method to get a database connection using PDO. This code is located on the file `/config/database.php`.
 
 ```
 <?php
@@ -89,7 +89,7 @@ The code below shows the database credentials and a method to get a database con
 ```
 The code below shows a class named Marker with several of its properties. It also shows a constructor method that will accept the database connection.
 
-We will use this class to read, insert and update data on the database.
+We will use this class to read and update data on the database. This code is located on the file `/models/markers.php`.
 
 ```
 <?php
@@ -155,6 +155,104 @@ We will use this class to read, insert and update data on the database.
         
             return false;
         }
+    }
+?>
+```
+Now we create the controllers for reading and updating the data.
+
+**Read** - Code founded in `marker/read.php`
+
+```
+<?php
+
+header("Access-Control-Allow-Origin: *");
+header("Content-Type: application/json; charset=UTF-8");
+
+include_once '../config/database.php';
+include_once '../models/markers.php';
+  
+$datasbase = new Database();
+$db = $database->getConnection();
+  
+$marker = new Marker($db);
+
+$stmt = $marker->read();
+$num = $stmt->rowCount();
+  
+if($num>0){
+  
+    $marker_arr=array();
+    $marker_arr["records"]=array();
+  
+    while ($row = $stmt->fetch(PDO::FETCH_ASSOC)){
+
+        extract($row);
+        
+        $marker_item=array(
+            "id" => $id,
+            "username" => $username,
+            "address" => html_entity_decode($address),
+            "lat" => $lat,
+            "lng" => $lng,
+            "amount" => $amount
+        );
+  
+        array_push($marker_arr["records"], $marker_item);
+    }
+  
+    http_response_code(200);
+  
+    echo json_encode($marker_arr);
+}
+else{
+  
+    http_response_code(404);
+  
+    echo json_encode(
+        array("message" => "No markers found.")
+    );
+}
+```
+
+**Update** - Code founded in `marker/update.php`
+```
+<?php
+    header("Access-Control-Allow-Origin: *");
+    header("Content-Type: application/json; charset=UTF-8");
+    header("Access-Control-Allow-Methods: POST");
+    header("Access-Control-Max-Age: 3600");
+    header("Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With");
+    
+    include_once '../config/database.php';
+    include_once '../models/marker.php';
+    
+    $database = new Database();
+    $db = $database->getConnection();
+    
+    $marker = new Marker($db);
+    
+    $data = json_decode(file_get_contents("php://input"));
+    
+    $marker->id = $data->id;
+    
+    $marker->username = $data->username;
+    $marker->address = $data->address;
+    $marker->lat = $data->lat;
+    $marker->lng = $data->lng;
+    $marker->amount = $data->amount;
+
+    if($marker->update()){
+    
+        http_response_code(200);
+    
+        echo json_encode(array("message" => "Marker was updated."));
+    }
+    
+    else{
+    
+        http_response_code(503);
+    
+        echo json_encode(array("message" => "Unable to update marker."));
     }
 ?>
 ```

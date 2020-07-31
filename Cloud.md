@@ -11,8 +11,8 @@ This part is responsible for organizing all the data provided by the HiveBins, w
 The code in the cloud is divided into two parts: API and Dashboard. The API is responsible for receiving all the data provided by the device and registering on our IBM Database. The Dashboard is an online platform where institutions and the government can see this data in real-time, helping the creation of better campaigns and public policies. The Dashboard can also be used by our crew, to monitor the condition of each HiveBin, making maintenance easier.
 
 Contents:
- * Database
- * API
+ * [Database](https://github.com/davicoscarelli/likebee/wiki/Cloud#database)
+ * [API](https://github.com/davicoscarelli/likebee/wiki/Cloud#api)
  * Dashboard
 
 ## Database

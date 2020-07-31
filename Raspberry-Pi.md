@@ -1,4 +1,4 @@
-## Steps (Tudorial by [EdjeElectronics]https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi)
+## Steps (Tudorial by [EdjeElectronics](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi))
 ### 1. Update the Raspberry Pi
 First, the Raspberry Pi needs to be fully updated. Open a terminal and issue:
 ```

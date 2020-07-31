@@ -381,7 +381,7 @@ echo '</markers>';
 ```
 Since now we have all the back-end set, we can interact with the user with the login page and the profile page, built with PHP and HTML.
 
-The Login Page shows the fields for the user and call the controller Login.
+The Login Page shows the fields for the user and calls the controller Login. It is located in the file `index.php`. 
 ```
 
 <?php
@@ -416,5 +416,10 @@ How it looks:
   <img src="https://user-images.githubusercontent.com/48040161/89088359-2f33ab00-d36e-11ea-8c70-1694cb480514.png">
 </p>
 
+Then, the Dashboard Page shows the interface where the user can interact with the data within a map. It is located in the file `profile.php`. 
+We are not showing the code here because it is quite big. But this is how it looks:
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48040161/89088359-2f33ab00-d36e-11ea-8c70-1694cb480514.png">
+</p>
 

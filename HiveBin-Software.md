@@ -11,10 +11,10 @@ HiveBin's internal system revolves around an artificial intelligence algorithm r
 The user starts the process by clicking on the "START" button on the device interface. Then, the code performs a routine to open the compartment where the user will insert the garbage. After detecting the insertion of a material, the device automatically closes the compartment to process the object. First, it uses image processing to identify whether an object exists or not. If the image processing detects an object, a frame is collected and fed into a TensorFlow model, which runs a Convolutional Neural Network to recognize the object and define the score to be given to the user. As soon as the model identifies the type of material, it returns the value which is assigned to a QRCode and displayed to the user.
 
 Content:
- * [Installing TensorFlow](https://github.com/davicoscarelli/likebee/wiki/HiveBin-Software/#2-install-tensorflow)
- * [Installing OpenCV](https://github.com/davicoscarelli/likebee/wiki/HiveBin-Software/3-install-opencv)
- * [Setting up Object Detection Api](https://github.com/davicoscarelli/likebee/wiki/HiveBin-Software/_edit#4-compile-and-install-protobuf)
- * [Installing and running the code](https://github.com/davicoscarelli/likebee/wiki/HiveBin-Software/_edit#installing-and-running-the-devices-code)
+ * [Installing TensorFlow](https://github.com/davicoscarelli/likebee/wiki/HiveBin-Software#2-install-tensorflow)
+ * [Installing OpenCV](https://github.com/davicoscarelli/likebee/wiki/HiveBin-Software#3-install-opencv)
+ * [Setting up Object Detection Api](https://github.com/davicoscarelli/likebee/wiki/HiveBin-Software#4-compile-and-install-protobuf)
+ * [Installing and running the code](https://github.com/davicoscarelli/likebee/wiki/HiveBin-Software#installing-and-running-the-devices-code)
  * [Online Interface Demo]()
 
 ## Setting up Tensorflow and OpenCV (Tutorial written by [EdjeElectronics](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi))

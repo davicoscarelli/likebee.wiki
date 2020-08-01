@@ -1,1 +1,31 @@
-### Mobile App
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/48040161/89069876-642e0680-d34a-11ea-9528-1d3182e29c2f.png">
+</p>
+
+# Mobile App
+
+The mobile app is where the user (person who discard their garbage in the HiveBin to obtain LikeBee Points) get the points and use them in exchange for discounts in partner stores.
+It was build in React Native and has 3 main parts.
+We didn't upload the code of it because of the size. Instead, we uploaded the APK if you want to test it. Also, we are linking an online mockup of the app if you don't want to install it on your device.
+
+Contents:
+ * Home
+ * Code Scanner
+ * Marketplace
+
+## Home
+The home page is where the users are aware of how much points they have. It is a clean interface written in Dart and the back-end written in Javascript. The back-end is responsible for making a CRUD from the database of the user's points and saving it on an `AsyncStorage`.
+
+This is how it looks:
+<p align="center">
+  <img height="500" src="https://user-images.githubusercontent.com/48040161/89088935-39a37400-d371-11ea-869e-554f7194920f.jpeg">
+</p>
+
+## Code Scanner
+This page is where the users scans the QRCodes to obtain the points. Its interface is written in Dart and the back-end written in Javascript. The back-end is responsible for two key functionalities: Save the points obtained by the user, and Log the information of the garbage in the database (Such as location, time, type, and amount of material).
+
+This is how it looks:
+<p align="center">
+  <img height="500" src="https://user-images.githubusercontent.com/48040161/89089145-483e5b00-d372-11ea-80dd-cfbffafee99c.jpeg">
+</p>
+

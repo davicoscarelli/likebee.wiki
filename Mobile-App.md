@@ -27,5 +27,18 @@ This page is where the users scans the QRCodes to obtain the points. Its interfa
 This is how it looks:
 <p align="center">
   <img height="500" src="https://user-images.githubusercontent.com/48040161/89089145-483e5b00-d372-11ea-80dd-cfbffafee99c.jpeg">
+  <img height="500" src="https://user-images.githubusercontent.com/48040161/89089194-7b80ea00-d372-11ea-81c1-d2635882fcbe.jpeg">
 </p>
+
+## Marketplace
+The Marketplace is where the users can exchange their LikeBee Points for discounts for partner stores. Its interface is written in Dart and the back-end written in Javascript. The back-end is responsible for making a CRUD of all products available close to the user, as well as all the logic behind the generation of the discount codes.
+
+This is how it looks:
+<p align="center">
+  <img height="500" src="https://user-images.githubusercontent.com/48040161/89089145-483e5b00-d372-11ea-80dd-cfbffafee99c.jpeg">
+  <img height="500" src="https://user-images.githubusercontent.com/48040161/89089194-7b80ea00-d372-11ea-81c1-d2635882fcbe.jpeg">
+</p>
+
+ 
+
 

@@ -15,7 +15,7 @@ Content:
  * [Installing OpenCV](https://github.com/davicoscarelli/likebee/wiki/HiveBin-Software#3-install-opencv)
  * [Setting up Object Detection Api](https://github.com/davicoscarelli/likebee/wiki/HiveBin-Software#4-compile-and-install-protobuf)
  * [Installing and running the code](https://github.com/davicoscarelli/likebee/wiki/HiveBin-Software#installing-and-running-the-devices-code)
- * [Online Interface Demo]()
+ * [Online Interface Demo](https://app.moqups.com/NHvJw5IJ2i/view)
 
 ## Setting up Tensorflow and OpenCV (Tutorial written by [EdjeElectronics](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi))
 ### 1. Update the Raspberry Pi

@@ -5,6 +5,7 @@
 # Like Bee
 
 Caring Together, Because Everyone Counts – Using AL and IoT to increase recycling rates and unite people upon this cause. Watch on youtube our video pitch:
+
 <a href="https://www.youtube.com/watch?v=T_n7cvsEm_Q">
   <p align="center">
     <img width="600" src="https://user-images.githubusercontent.com/48040161/89090654-aec77700-d37a-11ea-9a5b-916cf453d604.png">

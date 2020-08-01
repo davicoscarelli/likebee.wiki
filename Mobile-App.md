@@ -39,6 +39,6 @@ This is how it looks:
   <img height="500" src="https://user-images.githubusercontent.com/48040161/89089460-c3ecd780-d373-11ea-9eb9-ad63b57d9e39.jpeg">
 </p>
 
- 
-<iframe src="https://appetize.io/embed/qzfuqckk74p7eef032hqb1dvp0?device=nexus5&scale=100&autoplay=false&orientation=portrait&deviceColor=black" width="378px" height="800px" frameborder="0" scrolling="no"></iframe>
-
+<a href="https://appetize.io/app/qzfuqckk74p7eef032hqb1dvp0?device=nexus5&scale=75&orientation=portrait&osVersion=8.1&deviceColor=black" align="center">
+  <img height="500" src="https://user-images.githubusercontent.com/48040161/89088935-39a37400-d371-11ea-869e-554f7194920f.jpeg">
+</a>

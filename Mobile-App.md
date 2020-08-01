@@ -9,9 +9,10 @@ It was build in React Native and has 3 main parts.
 We didn't upload the code of it because of the size. Instead, we uploaded the APK if you want to test it. Also, we are linking an online mockup of the app if you don't want to install it on your device.
 
 Contents:
- * Home
- * Code Scanner
- * Marketplace
+ * [Home](https://github.com/davicoscarelli/likebee/wiki/Mobile-App#home)
+ * [Code Scanner](https://github.com/davicoscarelli/likebee/wiki/Mobile-App#code-scanner)
+ * [Marketplace](https://github.com/davicoscarelli/likebee/wiki/Mobile-App#marketplace)
+ * [Online Demo](https://github.com/davicoscarelli/likebee/wiki/Mobile-App#online-demo)
 
 ## Home
 The home page is where the users are aware of how much points they have. It is a clean interface written in Dart and the back-end written in Javascript. The back-end is responsible for making a CRUD from the database of the user's points and saving it on an `AsyncStorage`.
@@ -39,6 +40,10 @@ This is how it looks:
   <img height="500" src="https://user-images.githubusercontent.com/48040161/89089460-c3ecd780-d373-11ea-9eb9-ad63b57d9e39.jpeg">
 </p>
 
-<a href="https://appetize.io/app/qzfuqckk74p7eef032hqb1dvp0?device=nexus5&scale=75&orientation=portrait&osVersion=8.1&deviceColor=black" align="center">
-  <img height="500" src="https://user-images.githubusercontent.com/48040161/89088935-39a37400-d371-11ea-869e-554f7194920f.jpeg">
+##Online Demo
+Click on the image below to test the app online!
+<a href="https://appetize.io/app/qzfuqckk74p7eef032hqb1dvp0?device=nexus5&scale=75&orientation=portrait&osVersion=8.1&deviceColor=black" >
+ <p align="center">
+   <img height="500" src="https://user-images.githubusercontent.com/48040161/89088935-39a37400-d371-11ea-869e-554f7194920f.jpeg">
+ </p>
 </a>

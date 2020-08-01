@@ -35,8 +35,8 @@ The Marketplace is where the users can exchange their LikeBee Points for discoun
 
 This is how it looks:
 <p align="center">
-  <img height="500" src="https://user-images.githubusercontent.com/48040161/89089145-483e5b00-d372-11ea-80dd-cfbffafee99c.jpeg">
-  <img height="500" src="https://user-images.githubusercontent.com/48040161/89089194-7b80ea00-d372-11ea-81c1-d2635882fcbe.jpeg">
+  <img height="500" src="https://user-images.githubusercontent.com/48040161/89089457-b6375200-d373-11ea-9d46-88138333d3e4.jpeg">
+  <img height="500" src="https://user-images.githubusercontent.com/48040161/89089460-c3ecd780-d373-11ea-9eb9-ad63b57d9e39.jpeg">
 </p>
 
  

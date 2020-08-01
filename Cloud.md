@@ -420,6 +420,6 @@ Then, the Dashboard Page shows the interface where the user can interact with th
 We are not showing the code here because it is quite big. But this is how it looks:
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/48040161/89088359-2f33ab00-d36e-11ea-8c70-1694cb480514.png">
+  <img src="https://user-images.githubusercontent.com/48040161/89090573-1cbf6e80-d37a-11ea-9f5a-cfc390ba4232.png">
 </p>
 

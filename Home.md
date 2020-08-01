@@ -33,7 +33,7 @@ In the end of each day all HiveBins around a city send statics regarding what wa
 #### HiveBin's Hardware:
 
 * Servo motors;
-* Camera module (using Multilaser Nightvision WC045);
+* Camera module (using the Camera module OV5647);
 * Solenoid lock;
 * Raspberry Pi 3;
 * 7" touch display (10cm x 10 cm);

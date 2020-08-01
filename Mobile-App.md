@@ -40,7 +40,7 @@ This is how it looks:
   <img height="500" src="https://user-images.githubusercontent.com/48040161/89089460-c3ecd780-d373-11ea-9eb9-ad63b57d9e39.jpeg">
 </p>
 
-##Online Demo
+## Online Demo
 Click on the image below to test the app online!
 <a href="https://appetize.io/app/qzfuqckk74p7eef032hqb1dvp0?device=nexus5&scale=75&orientation=portrait&osVersion=8.1&deviceColor=black" >
  <p align="center">
